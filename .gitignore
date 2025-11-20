@@ -1,0 +1,42 @@
+# ---------------------------
+# terraform
+# ---------------------------
+
+#ローカルのTerraform実体
+.terraform/
+
+#Terraform state
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+#Stateのバックアップ
+*.backup
+
+#Terraformの実数・変数ファイル（秘密情報）
+*.tfvars
+*.auto.tfvars
+
+#Provider lock（同じバージョンを共有したい場合は同期）
+.terraform.lock.hcl
+
+# ---------------------------
+# OS / Editor
+# ---------------------------
+
+#Windows
+Thumbs.db
+Desktop.ini
+
+#macOS
+.DS_Store
+
+#VS Code
+.vscode/
+*.code-workspace
+
+#Python virtual env（必要なら）
+.env/
+venv/
+
